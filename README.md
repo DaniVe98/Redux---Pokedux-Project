@@ -3,6 +3,8 @@
 
 Aplicación creada con React + Redux Toolkit que consume la API pública de Pokémon para mostrar una Pokédex interactiva, dinámica y totalmente responsive.
 
+**Live demo:** https://redux-pokedux-project.netlify.app/
+
 # 🎯 Descripción del proyecto
 
 Este proyecto es una Pokedux, una Pokédex integrada con Redux Toolkit.
